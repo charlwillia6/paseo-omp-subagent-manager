@@ -1,0 +1,8 @@
+{
+  "id": "omp-subagents",
+  "name": "OMP Subagents",
+  "description": "Shows OMP subagents (task-spawned child omp sessions) for the selected workspace in a right-side tab, reading OMP session JSONL transcripts from disk.",
+  "requirements": {
+    "paseo": ">=0.22.0"
+  }
+}
