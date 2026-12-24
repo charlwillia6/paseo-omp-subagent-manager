@@ -25,7 +25,7 @@ The daemon-side handler scans `~/.omp/agent/sessions` (configurable root), forwa
 ## Install
 
 ```bash
-paseo plugin install github:<owner>/<repo> --ref main
+paseo plugin install github:charlwillia6/paseo-omp-subagent-manager --ref main
 ```
 
 Or install from a local folder (development):
@@ -47,3 +47,7 @@ paseo plugin reload omp-subagents
 npm run typecheck
 paseo plugin reload omp-subagents
 ```
+
+## License
+
+MIT — free to use, copy, modify, and distribute. See [LICENSE](LICENSE).
